@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Brooke Linden"
+  description: "Fantasy Romance Author"
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: books.qmd
+        text: Books
+      - href: about.qmd
+        text: About
+    right:
+      - text: "Newsletter"
+        href: https://your-kit-link.com
+        target: _blank
+  page-footer:
+    background: light
+    center: |
+      © 2025 Brooke Linden &nbsp;·&nbsp;
+      [Threads](https://threads.net/@yourhandle){target="_blank"} &nbsp;·&nbsp;
+      [Newsletter](https://your-kit-link.com){target="_blank"}
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">

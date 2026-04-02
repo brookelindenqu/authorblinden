@@ -1,0 +1,44 @@
+---
+title: "About"
+---
+
+::: {.columns}
+
+::: {.column width="35%" style="text-align:center; padding-top: 0.5rem;"}
+
+<!-- Add your photo here when ready:
+![Brooke Linden](images/author-photo.jpg){style="border-radius: 50%; max-width: 220px; box-shadow: 4px 4px 18px rgba(61,43,31,0.12);"}
+-->
+
+::: {style="width: 220px; height: 220px; border-radius: 50%; background: linear-gradient(135deg, #EAD9C8, #C49A8A); margin: 0 auto; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-style: italic; color: #7A6055; font-size: 0.95rem;"}
+*photo coming soon*
+:::
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="60%"}
+
+::: {.section-rule}
+:::
+
+*[Write your bio here in whatever voice feels like you. Third person is traditional for author bios but first person is totally fine too and feels warmer. A few sentences about who you are, what you write, and one or two personal details that make you a human — not just a brand. For example:]*
+
+Brooke Linden writes fantasy romance with complicated magic, slow-burn tension, and characters who refuse to do the easy thing. She lives in Ontario with her family, a beagle who believes he is in charge, and a mare who absolutely is.
+
+When she's not writing, she's probably on horseback, deep in a research rabbit hole, or making things on Canva at 11pm.
+
+*Fractured*, the first book in the Shattered Realms series, is her debut novel.
+
+<br>
+
+**Find me online:**
+
+- [Threads](https://threads.net/@yourhandle){target="_blank"}
+- [Newsletter](https://your-kit-link.com){target="_blank"}
+
+:::
+
+:::

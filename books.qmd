@@ -1,0 +1,66 @@
+---
+title: "Books"
+---
+
+## Shattered Realms Series
+
+::: {.section-rule}
+:::
+
+<br>
+
+::: {.columns}
+
+::: {.column width="35%" style="text-align:center;"}
+
+::: {.book-cover-placeholder}
+*Fractured*\
+*cover coming soon*
+:::
+
+<!-- Replace with your cover image once you have it:
+::: {.book-cover}
+![Fractured cover](images/fractured-cover.jpg)
+:::
+-->
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="60%"}
+
+### Fractured
+#### *Shattered Realms, Book One*
+
+<br>
+
+*[Your full blurb goes here. This is where you put the back-cover copy — a punchy hook, the setup, the stakes, end on a question or a tease. Aim for 150–200 words. Make them need to know what happens.]*
+
+<br>
+
+**Genre:** Fantasy Romance  
+**Status:** Coming Soon
+
+<br>
+
+<!-- Once published, add buy links like this:
+[Buy on Amazon](#){.btn-newsletter}
+&nbsp;&nbsp;
+[Other Retailers](#){.btn-secondary-outline}
+-->
+
+[Join the newsletter to be notified at launch →](https://your-kit-link.com){.btn-newsletter target="_blank"}
+
+:::
+
+:::
+
+<br><br>
+
+---
+
+::: {style="color: #9E7B6E; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.2rem; text-align: center; padding: 2rem 0;"}
+*Book Two coming soon.*
+:::

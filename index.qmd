@@ -1,0 +1,98 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero}
+
+::: {.hero-title}
+Brooke Linden
+:::
+
+::: {.hero-subtitle}
+Fantasy Romance · Slow Burns · Magic & Mayhem
+:::
+
+::: {.hero-divider}
+:::
+
+*Epic worlds. Complicated hearts. Stories that stay with you.*
+
+<br>
+
+[Join My Newsletter](https://your-kit-link.com){.btn-newsletter target="_blank"}
+
+:::
+
+<br>
+
+::: {.container}
+
+::: {.columns}
+
+::: {.column width="40%" style="text-align:center; padding-top: 1rem;"}
+
+::: {.book-cover-placeholder}
+*Fractured*\
+*cover coming soon*
+:::
+
+<!-- When you have your cover, replace the block above with:
+::: {.book-cover}
+![Fractured cover](images/fractured-cover.jpg)
+:::
+-->
+
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="55%" style="padding-top: 1.5rem;"}
+
+::: {.section-title}
+Fractured
+:::
+
+::: {.section-rule}
+:::
+
+*Shattered Realms · Book One*
+
+<br>
+
+A kingdom on the edge of collapse. A magic that runs on memory and water. And two people who should not, under any circumstances, fall for each other.
+
+**Coming soon.**
+
+<br>
+
+[Read More](books.qmd){.btn-secondary-outline}
+
+:::
+
+:::
+
+<br><br>
+
+---
+
+::: {style="text-align:center; padding: 3rem 0;"}
+
+::: {.section-title}
+Stay in the Loop
+:::
+
+::: {.section-rule style="margin: 0.75rem auto 1.5rem;"}
+:::
+
+News, cover reveals, and the occasional behind-the-scenes look at the Shattered Realms.\
+No spam. Unsubscribe whenever.
+
+<br>
+
+[Subscribe to the Newsletter](https://your-kit-link.com){.btn-newsletter target="_blank"}
+
+:::
+
+:::
